@@ -1,10 +1,14 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <title>RojgarNest — New address</title>
-<link rel="canonical" href="https://rojgarnest.in/naukri/result.html">
-<meta http-equiv="refresh" content="0; url=https://rojgarnest.in/naukri/result.html">
+<link rel="canonical" href="https://www.rojgarnest.in/naukri/result.html">
+<meta http-equiv="refresh" content="0; url=https://www.rojgarnest.in/naukri/result.html">
 <script>
 const path = location.pathname.replace(/^\/jobsamaachaar(?:\/|$)/, "");
-location.replace(new URL(path.replace(/^\/+/, ""), "https://rojgarnest.in/").href + location.search + location.hash);
+const destination = new URL("https://www.rojgarnest.in/");
+destination.pathname = path === "index.html" ? "/" : "/" + path.replace(/^\/+/, "");
+destination.search = location.search;
+destination.hash = location.hash;
+location.replace(destination.href);
 </script></head>
-<body><p>JobSamaachaar is now RojgarNest. <a href="https://rojgarnest.in/naukri/result.html">Continue to RojgarNest</a>.</p></body></html>
+<body><p>JobSamaachaar is now RojgarNest. <a href="https://www.rojgarnest.in/naukri/result.html">Continue to RojgarNest</a>.</p></body></html>
